@@ -1,0 +1,15 @@
+{
+  "title": "ZALUPA LOADER 4.7",
+  "toggles": [
+    {"key": "esp", "label": "ESP", "enabled": true},
+    {"key": "names", "label": "NAMES", "enabled": true},
+    {"key": "health", "label": "HEALTH", "enabled": true},
+    {"key": "distance", "label": "DISTANCE", "enabled": true},
+    {"key": "lines", "label": "LINES", "enabled": true},
+    {"key": "radar", "label": "RADAR", "enabled": true},
+    {"key": "bots", "label": "BOTS", "enabled": false},
+    {"key": "aim", "label": "AIM", "enabled": false},
+    {"key": "dance", "label": "DANCE", "enabled": false}
+  ],
+  "colors": {"accent": "#4CE0B3"}
+}
